@@ -43,3 +43,4 @@ aa32	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f
 aa33	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
 try	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	Trial of the setup, quick mode, not counted
 plant-n1	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	Plant: n-plus-one	n-plus-one.patch
+plant-slow	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	Plant: slow-handler	slow-handler.patch

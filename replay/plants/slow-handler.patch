@@ -1,0 +1,12 @@
+diff --git a/server/endpoints/workspaces.js b/server/endpoints/workspaces.js
+index 842282fe..3b94d744 100644
+--- a/server/endpoints/workspaces.js
++++ b/server/endpoints/workspaces.js
+@@ -413,6 +413,7 @@ function workspaceEndpoints(app) {
+       try {
+         const { slug } = request.params;
+         const includeDocuments = request.query.includeDocuments !== "false";
++        await new Promise((done) => setTimeout(done, 170));
+         const user = await userFromSession(request, response);
+         const workspace = multiUserMode(response)
+           ? await Workspace.getWithUser(user, { slug }, { includeDocuments })
