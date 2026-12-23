@@ -1,0 +1,27 @@
+# By hand: `pairrun init --yes` (1.4.1) refused, because one of the app's optional connectors can
+# talk to SQL Server. The app's own data is in a SQLite file in its folder. The steps are the ones in
+# its BARE_METAL.md.
+version: 1
+
+app:
+  build: >-
+    (cd frontend && yarn install --frozen-lockfile && VITE_API_BASE=/api yarn build)
+    && rm -rf server/public && cp -R frontend/dist server/public
+    && cd server && yarn install --frozen-lockfile
+    && npx prisma generate --schema=./prisma/schema.prisma
+    && npx prisma migrate deploy --schema=./prisma/schema.prisma
+  # Settings a first visit would ask for. The model server is never called: no page here chats.
+  start: >-
+    cd server && SERVER_PORT=$PORT NODE_ENV=production STORAGE_DIR="$PWD/storage" DISABLE_TELEMETRY=true
+    JWT_SECRET=pairrun-test-key-only SIG_KEY=pairrun-test-key-only-not-a-secret-1 SIG_SALT=pairrun-test-key-only-not-a-secret-2
+    LLM_PROVIDER=ollama OLLAMA_BASE_PATH=http://127.0.0.1:9 OLLAMA_MODEL_PREF=none
+    node index.js
+  ready: /api/ping
+  seed: cd server && node prisma/seed.js && node pairrun_seed.js
+
+flows:
+  - perf/home.spec.ts
+  - perf/workspace.spec.ts
+  - perf/thread.spec.ts
+
+blocking: on

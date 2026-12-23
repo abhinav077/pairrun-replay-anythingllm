@@ -1,0 +1,45 @@
+pr7862	7862	78c4b7a8a962b73420739e62a62c12cded6d5b89	5290caa96209d3cdb3d24ff0c308083f613a745e	fix: fall back to a regular completion on the OpenAI-compatible endpoint when streaming is disabled
+pr7745	7745	359c09db5b138c19c3fe8dae258c4a780b300d26	78c4b7a8a962b73420739e62a62c12cded6d5b89	fix: keep the values of filled-in PDF forms
+pr7849	7849	95052ce679440bd750252be5a2ff5b7e87620c4a	359c09db5b138c19c3fe8dae258c4a780b300d26	fix: show failed upload rows and chat attachments when the request throws
+pr7844	7844	3de52695d820fbf6186141cf516b72118f5e90d7	95052ce679440bd750252be5a2ff5b7e87620c4a	fix: fetch raw GitHub content when inline text is omitted
+pr7842	7842	593d12da4e55b8770b593de61a055c1e304a7173	3de52695d820fbf6186141cf516b72118f5e90d7	fix: route Bedrock Gemma 4, Grok and non-Anthropic inference profiles to /openai/v1
+pr7861	7861	7893a42298c0498da296f20c4ecb1c5b3c7b8791	593d12da4e55b8770b593de61a055c1e304a7173	fix: preserve Chroma source IDs when reusing cached embeddings
+pr7836	7836	5831817acb5a84f364fc1f2de5f7436351ba8276	7893a42298c0498da296f20c4ecb1c5b3c7b8791	fix: preserve PGVector source IDs when reusing cached embeddings
+pr7832	7832	438bf8559e96db153bf9821765ace42d3a3b4963	5831817acb5a84f364fc1f2de5f7436351ba8276	fix: isolate concurrent linked file downloads in the hotdir
+pr7830	7830	e35ccf287d193a294cdfc9cbce23da630ba60d4a	438bf8559e96db153bf9821765ace42d3a3b4963	fix: respect the per-response agent tool call limit
+pr7853	7853	a8a01f928c1f929e6661496b5075664121c5503f	e35ccf287d193a294cdfc9cbce23da630ba60d4a	fix: honor the Agent Flow Direct Output setting for API responses
+aa01	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa02	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa03	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa04	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa05	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa06	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa07	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa08	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa09	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa10	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa11	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa12	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa13	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa14	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa15	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa16	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa17	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa18	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa19	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa20	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa21	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa22	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa23	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa24	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa25	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa26	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa27	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa28	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa29	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa30	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa31	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa32	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+aa33	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	A/A: the newest merged commit against itself
+try	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	Trial of the setup, quick mode, not counted
+plant-n1	-	5290caa96209d3cdb3d24ff0c308083f613a745e	5290caa96209d3cdb3d24ff0c308083f613a745e	Plant: n-plus-one	n-plus-one.patch

@@ -1,0 +1,14 @@
+diff --git a/server/endpoints/workspaceThreads.js b/server/endpoints/workspaceThreads.js
+index a0aabc52..a15481f6 100644
+--- a/server/endpoints/workspaceThreads.js
++++ b/server/endpoints/workspaceThreads.js
+@@ -75,6 +75,9 @@ function workspaceThreadEndpoints(app) {
+           workspace_id: workspace.id,
+           user_id: user?.id || null,
+         });
++        for (const thread of threads) {
++          thread.chatCount = await WorkspaceChats.count({ thread_id: thread.id });
++        }
+ 
+         const defaultThreadChatCount = await WorkspaceChats.count({
+           workspaceId: workspace.id,
