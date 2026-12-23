@@ -1,0 +1,17 @@
+{
+  "id": "plant-n1",
+  "pr": "-",
+  "base": "5290caa96209d3cdb3d24ff0c308083f613a745e",
+  "merged": "5290caa96209d3cdb3d24ff0c308083f613a745e",
+  "b": "80c880ff833fa5740f2ac64079f1b2b7dd41129e",
+  "p": "18941d4cb5eec3ae1875f0f22ae05c0b5456df46",
+  "outcome": "regression",
+  "exitCode": "1",
+  "mode": "full",
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "run": "51350801104",
+  "attempt": "1",
+  "finished": "2026-12-23T14:12:27Z",
+  "image": "20261214.36.1",
+  "minutes": 9.2
+}
